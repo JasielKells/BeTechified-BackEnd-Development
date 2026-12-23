@@ -1,4 +1,5 @@
 require('dotenv').config();
+
 const checkEnv = require('./config/checkEnv.js');
 const connectDB = require('./config/db.js');
 const app = require('./app.js');
